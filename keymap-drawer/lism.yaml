@@ -1,5 +1,48 @@
 layout: {zmk_keyboard: lism}
 layers:
+  Windows US Base:
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - A
+  - {t: S, h: LALT}
+  - {t: D, h: LSHIFT}
+  - {t: F, h: LGUI}
+  - {t: G, h: LCTRL}
+  - {t: H, h: RCTRL}
+  - {t: J, h: RGUI}
+  - {t: K, h: RSHIFT}
+  - {t: L, h: RALT}
+  - {t: '-', h: Windows US Mouse/Nav}
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - N
+  - M
+  - ','
+  - .
+  - {t: /, h: Windows US Fn/Num}
+  - LCTRL
+  - {t: ESC, h: Global Settings}
+  - {t: '`', h: Global Settings}
+  - Sft+Gui+4
+  - {t: SPACE, h: Windows US Mouse/Nav}
+  - {t: TAB, h: Windows US Fn/Num}
+  - RIGHT SHIFT
+  - {t: BS, h: Windows US Fn/Num}
+  - Sft+Gui+4
+  - {t: Ctl+SPACE, h: Global Settings}
+  - {t: ESC, h: Global Settings}
+  - ENTER
   Windows JIS Base:
   - Q
   - W
@@ -258,49 +301,6 @@ layers:
   - {t: Ctl+Z, h: RALT}
   - {t: Ctl+Y, h: RCTRL}
   - {t: ▽, type: trans}
-  Windows US Base:
-  - Q
-  - W
-  - E
-  - R
-  - T
-  - Y
-  - U
-  - I
-  - O
-  - P
-  - A
-  - {t: S, h: LALT}
-  - {t: D, h: LSHIFT}
-  - {t: F, h: LGUI}
-  - {t: G, h: LCTRL}
-  - {t: H, h: RCTRL}
-  - {t: J, h: RGUI}
-  - {t: K, h: RSHIFT}
-  - {t: L, h: RALT}
-  - {t: '-', h: Windows US Mouse/Nav}
-  - Z
-  - X
-  - C
-  - V
-  - B
-  - N
-  - M
-  - ','
-  - .
-  - {t: /, h: Windows US Fn/Num}
-  - LCTRL
-  - {t: ESC, h: Global Settings}
-  - {t: '`', h: Global Settings}
-  - Sft+Gui+4
-  - {t: SPACE, h: Windows US Mouse/Nav}
-  - {t: TAB, h: Windows US Fn/Num}
-  - RIGHT SHIFT
-  - {t: BS, h: Windows US Fn/Num}
-  - Sft+Gui+4
-  - {t: Ctl+SPACE, h: Global Settings}
-  - {t: ESC, h: Global Settings}
-  - ENTER
   Windows US Fn/Num:
   - F2
   - F3
@@ -388,11 +388,11 @@ layers:
   - {t: Ctl+Y, h: RCTRL}
   - {t: ▽, type: trans}
   Global Settings:
-  - {t: BT, h: '0'}
-  - {t: BT, h: '1'}
-  - {t: BT, h: '2'}
-  - {t: BT, h: '3'}
   - {t: BT, h: '4'}
+  - {t: BT, h: '7'}
+  - {t: BT, h: '6'}
+  - {t: BT, h: '5'}
+  - {t: BT, h: '0'}
   - {t: BT, h: '0'}
   - {t: BT, h: '1'}
   - {t: BT, h: '2'}
